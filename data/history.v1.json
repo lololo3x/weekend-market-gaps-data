@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T17:03:02.411Z",
+  "generated_at": "2026-12-07T09:29:19.736Z",
   "source": {
     "venue": "Hyperliquid",
     "dex": "xyz",
@@ -20,8 +20,184 @@
     "reopenGapPct": "(reopenPrice - lastClose) / lastClose x 100",
     "sameDirection": "Whether weekendMovePct and reopenGapPct have the same sign"
   },
-  "count": 252,
+  "count": 268,
   "records": [
+    {
+      "asset": "aapl",
+      "weekend": "2026-12-04",
+      "lastClose": 345.8,
+      "preReopenPrice": 346.15,
+      "reopenPrice": 344.88,
+      "cashOpen": null,
+      "weekendMovePct": 0.10121457489877556,
+      "reopenGapPct": -0.26604973973395485,
+      "sameDirection": false
+    },
+    {
+      "asset": "brent",
+      "weekend": "2026-12-04",
+      "lastClose": 91.235,
+      "preReopenPrice": 91.844,
+      "reopenPrice": 91.395,
+      "cashOpen": null,
+      "weekendMovePct": 0.6675069874499859,
+      "reopenGapPct": 0.17537129391132417,
+      "sameDirection": true
+    },
+    {
+      "asset": "copper",
+      "weekend": "2026-12-04",
+      "lastClose": 5.6739,
+      "preReopenPrice": 5.6833,
+      "reopenPrice": 5.6477,
+      "cashOpen": null,
+      "weekendMovePct": 0.16567087893689167,
+      "reopenGapPct": -0.46176351363258666,
+      "sameDirection": false
+    },
+    {
+      "asset": "eurusd",
+      "weekend": "2026-12-04",
+      "lastClose": 1.0832,
+      "preReopenPrice": 1.0816,
+      "reopenPrice": 1.0817,
+      "cashOpen": null,
+      "weekendMovePct": -0.1477104874446128,
+      "reopenGapPct": -0.1384785819793053,
+      "sameDirection": true
+    },
+    {
+      "asset": "gbpusd",
+      "weekend": "2026-12-04",
+      "lastClose": 1.2986,
+      "preReopenPrice": 1.3028,
+      "reopenPrice": 1.3008,
+      "cashOpen": null,
+      "weekendMovePct": 0.32342522716771765,
+      "reopenGapPct": 0.16941321423070843,
+      "sameDirection": true
+    },
+    {
+      "asset": "gold",
+      "weekend": "2026-12-04",
+      "lastClose": 3797.5,
+      "preReopenPrice": 3797.5,
+      "reopenPrice": 3797.1,
+      "cashOpen": null,
+      "weekendMovePct": 0,
+      "reopenGapPct": -0.010533245556289426,
+      "sameDirection": false
+    },
+    {
+      "asset": "jp225",
+      "weekend": "2026-12-04",
+      "lastClose": 60129,
+      "preReopenPrice": 60196,
+      "reopenPrice": 60049,
+      "cashOpen": null,
+      "weekendMovePct": 0.11142709840509571,
+      "reopenGapPct": -0.13304728167772623,
+      "sameDirection": false
+    },
+    {
+      "asset": "kr200",
+      "weekend": "2026-12-04",
+      "lastClose": 826.82,
+      "preReopenPrice": 829.3,
+      "reopenPrice": 826.08,
+      "cashOpen": null,
+      "weekendMovePct": 0.29994436515806394,
+      "reopenGapPct": -0.08949952831329783,
+      "sameDirection": false
+    },
+    {
+      "asset": "natgas",
+      "weekend": "2026-12-04",
+      "lastClose": 3.5255,
+      "preReopenPrice": 3.5122,
+      "reopenPrice": 3.4595,
+      "cashOpen": null,
+      "weekendMovePct": -0.37725145369451396,
+      "reopenGapPct": -1.8720748829953278,
+      "sameDirection": true
+    },
+    {
+      "asset": "ndx",
+      "weekend": "2026-12-04",
+      "lastClose": 26894,
+      "preReopenPrice": 26992,
+      "reopenPrice": 26901,
+      "cashOpen": null,
+      "weekendMovePct": 0.3643935450286309,
+      "reopenGapPct": 0.026028110359187923,
+      "sameDirection": true
+    },
+    {
+      "asset": "nvda",
+      "weekend": "2026-12-04",
+      "lastClose": 138.85,
+      "preReopenPrice": 139.91,
+      "reopenPrice": 139.63,
+      "cashOpen": null,
+      "weekendMovePct": 0.7634137558516402,
+      "reopenGapPct": 0.5617572920417725,
+      "sameDirection": true
+    },
+    {
+      "asset": "silver",
+      "weekend": "2026-12-04",
+      "lastClose": 46.397,
+      "preReopenPrice": 46.396,
+      "reopenPrice": 46.376,
+      "cashOpen": null,
+      "weekendMovePct": -0.002155311765841907,
+      "reopenGapPct": -0.04526154708278724,
+      "sameDirection": true
+    },
+    {
+      "asset": "spx",
+      "weekend": "2026-12-04",
+      "lastClose": 7296.2,
+      "preReopenPrice": 7301.5,
+      "reopenPrice": 7288.3,
+      "cashOpen": null,
+      "weekendMovePct": 0.07264055261643296,
+      "reopenGapPct": -0.10827554069241024,
+      "sameDirection": false
+    },
+    {
+      "asset": "tsla",
+      "weekend": "2026-12-04",
+      "lastClose": 410.35,
+      "preReopenPrice": 414.17,
+      "reopenPrice": 413.54,
+      "cashOpen": null,
+      "weekendMovePct": 0.9309126355550124,
+      "reopenGapPct": 0.7773851590106001,
+      "sameDirection": true
+    },
+    {
+      "asset": "usdjpy",
+      "weekend": "2026-12-04",
+      "lastClose": 160.62,
+      "preReopenPrice": 160.87,
+      "reopenPrice": 160.86,
+      "cashOpen": null,
+      "weekendMovePct": 0.15564686838500807,
+      "reopenGapPct": 0.14942099364961345,
+      "sameDirection": true
+    },
+    {
+      "asset": "wti",
+      "weekend": "2026-12-04",
+      "lastClose": 82.941,
+      "preReopenPrice": 83.553,
+      "reopenPrice": 83.114,
+      "cashOpen": null,
+      "weekendMovePct": 0.7378739103700157,
+      "reopenGapPct": 0.20858200407518815,
+      "sameDirection": true
+    },
     {
       "asset": "aapl",
       "weekend": "2026-11-27",
